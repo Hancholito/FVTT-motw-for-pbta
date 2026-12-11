@@ -12,7 +12,7 @@
 *Module non officiel, gratuit et publié avec l'autorisation de Michael Sands.*
 
 🇬🇧 **[English version → README.en.md](README.en.md)**
-🇫🇷**J’ÉTUDIE LA POSSIBILITÉ DE REMPLACER CE MODULE PAR UN SIMPLE PACK DE TRADUCTION FR POUR BABELE**
+🇫🇷 **J’ÉTUDIE LA POSSIBILITÉ DE REMPLACER CE MODULE PAR UN SIMPLE PACK DE TRADUCTION FR POUR BABELE.**
 
 </div>
 
