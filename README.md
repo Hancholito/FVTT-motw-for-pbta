@@ -32,7 +32,7 @@ You play the hunters, the Keeper runs the monsters. We'll deal with the paperwor
    | Edition | Manifest |
    |---|---|
    | 🇬🇧 English (`motw-for-pbta-en`) | `https://github.com/Hancholito/FVTT-motw-for-pbta/releases/latest/download/module-en.json` |
-   | 🇫🇷 French (`motw-for-pbta`) | `https://github.com/Hancholito/FVTT-motw-for-pbta/releases/latest/download/module-fr.json` |
+
 
 3. Create or open a **Powered by the Apocalypse** world (Asacolips' [pbta](https://gitlab.com/asacolips-projects/foundry-mods/pbta) system, version 1.2.0 or later) and enable the module.
 
@@ -82,12 +82,12 @@ Key points of the chapter on playing a hunter, translated and split into journal
 
 ## Two editions, one repository
 
-| | French edition (`fr/`) | English edition (`en/`) |
+| | English edition (`en/`) |
 |---|---|---|
 | Texts | Full French translation of the compendiums | Original texts |
 | Extra playbooks | 9, from the French PDF | 9, **unofficial translation** from the French |
 | Plus | *Playing a Hunter* | |
-| Changelog | [`fr/CHANGELOG.md`](fr/CHANGELOG.md) | [`en/CHANGELOG.md`](en/CHANGELOG.md) |
+| Changelog | | [`en/CHANGELOG.md`](en/CHANGELOG.md) |
 
 Both editions share the same version numbers and features.
 
