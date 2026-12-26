@@ -7,11 +7,11 @@
 ![PbtA 1.2.0+](https://img.shields.io/badge/PbtA-1.2.0%2B-8a2be2?style=flat-square)
 [![Latest version](https://img.shields.io/github/v/release/Hancholito/FVTT-motw-for-pbta?style=flat-square&label=version)](../../releases/latest)
 ![Free](https://img.shields.io/badge/price-free-brightgreen?style=flat-square)
-![FR / EN](https://img.shields.io/badge/languages-FR%20%7C%20EN-orange?style=flat-square)
+
 
 *Unofficial, free module, published with Michael Sands' permission.*
 
-🇫🇷 **[Version française → README.md](README.md)**
+🇫🇷 **FRENCH IS REMOVED AND WILL BE REPLACED BY A PROPER BABELE TRADUCTION PACK FOR THIS MODULE**
 
 </div>
 
