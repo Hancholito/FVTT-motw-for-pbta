@@ -160,7 +160,7 @@ export async function openImprovements(actor) {
   }
 }
 
-async function levelUp(actor) {
+export async function levelUp(actor) {
   const xp = Object.entries(actor.system.attributes ?? {}).find(([, d]) => d.type === 'Xp');
   const upd = { 'system.advancements': (actor.system.advancements ?? 0) + 1 };
   if (xp) upd[`system.attributes.${xp[0]}.value`] = 0;
@@ -174,6 +174,18 @@ function bind(app, html) {
   const actor = app.actor ?? app.document;
   if (!root || actor?.type !== 'character') return;
   if (!game.user.isGM) root.querySelectorAll('input[name="system.advancements"]').forEach((el) => { el.readOnly = true; el.tabIndex = -1; el.classList.add('motw-level-locked'); });
+  // Improvements still to choose (window closed without confirming): a badge reopens the window.
+  const pending = actor.getFlag(MOD, 'pending') ?? 0;
+  root.querySelectorAll('.motw-pending').forEach((e) => e.remove());
+  const adv = root.querySelector('.advancement');
+  if (pending > 0 && adv && actor.isOwner) {
+    const b = document.createElement('a');
+    b.className = 'motw-pending';
+    b.dataset.tooltip = 'Improvements to choose';
+    b.innerHTML = `<i class="fas fa-star"></i> ${pending}`;
+    b.addEventListener('click', (ev) => { ev.preventDefault(); ev.stopPropagation(); openImprovements(actor); });
+    adv.after(b);
+  }
   if (root.dataset.motwLvl) return;
   root.dataset.motwLvl = '1';
   root.addEventListener('click', (ev) => {

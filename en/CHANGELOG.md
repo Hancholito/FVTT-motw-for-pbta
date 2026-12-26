@@ -2,6 +2,16 @@
 
 All changes made since the base version (**0.4.5**, motw-for-pbta by Rangertheman, Foundry v12). The English edition shares its version numbers with the French edition.
 
+## [Unreleased] — Experience automation
+### Added
+- **Experience on a miss**: a move or rating roll totalling 6 or less marks one experience box on the hunter who rolled (flat attribute rolls are ignored). Only the original roll counts; shifting the result afterwards changes nothing.
+- **"Mark experience" button** on the chat card of moves that grant experience, shown only when the result obtained carries that instruction (Manipulate Someone, Premonition, Mental Dominion…) or, for unrolled moves, on the card itself (Dutiful, Contrary, Often Right, Always The Victim…). When another hunter is the one who marks experience, a window asks which one. A player can give experience to a hunter they don't own: a connected GM applies it.
+- End of Session stays manual.
+- **Automatic level-up**: when the fifth experience box is marked, experience resets, the level goes up and the improvements window opens for the hunter's player (or the GM if the player is offline).
+- A star badge next to the level arrow shows improvements still to choose; click it to reopen the window.
+### Changed
+- `module.json`: `socket: true` (needed to relay experience through the GM). Restart Foundry after updating.
+
 ## [0.14.0] — Choice windows on level-up
 ### Added
 - Level-up: improvements that used to be only written down by hand now open a choice window.

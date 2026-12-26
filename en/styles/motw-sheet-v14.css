@@ -339,3 +339,10 @@ input.motw-level-locked { pointer-events: none; background: transparent; }
 .motw-gear__item small { margin-left: auto; opacity: .7; text-align: right; }
 .motw-gear__item input { flex: 0 0 auto; margin: 0; }
 .motw-gear__total { margin: 8px 0 0; }
+
+/* Experience automation */
+.motw-pending { margin-left: 4px; padding: 0 6px; border-radius: 10px; background: #b8860b; color: #fff; font-size: 12px; cursor: pointer; white-space: nowrap; }
+.motw-pending:hover { background: #d4a017; text-shadow: none; }
+.motw-xp-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-top: 6px; }
+.motw-xp-row .motw-xp-btn { flex: 1 1 auto; line-height: 24px; font-size: 12px; }
+.motw-xp-row .motw-xp-done { font-size: 12px; font-style: italic; color: #7a5c00; }
